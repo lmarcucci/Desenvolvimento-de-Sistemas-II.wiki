@@ -17,5 +17,9 @@ Gestor: Criar Projeto, Adicionar Funcionário ao Projeto, Gerenciar Projeto e Fi
 4. Gerenciar Projeto:
 5. Finalizar Projeto:
 *  Descrever 1 caso de uso crítico/mais importante do sistema de forma completa: 
+![WhatsApp Image 2023-02-28 at 14 33 36](https://user-images.githubusercontent.com/100793341/222000045-50dba9b4-50e4-4a54-951b-294d9efa55ba.jpeg)
+![WhatsApp Image 2023-02-28 at 14 33 37](https://user-images.githubusercontent.com/100793341/222000051-694e1728-d8ad-497a-90bf-6032dcc99a40.jpeg)
+![WhatsApp Image 2023-02-28 at 14 33 37 (1)](https://user-images.githubusercontent.com/100793341/222000056-4745903d-fe59-4bce-a71c-daefdb6da5b3.jpeg)
+
 *  Desenvolver um diagrama de caso de uso UML para facilitar a visualização dos casos de uso listados no item 1:
 ![software_gerenciamento_projetos](https://user-images.githubusercontent.com/100793341/221724399-251dfaf7-512f-44b0-89e8-5f4e91069034.png)

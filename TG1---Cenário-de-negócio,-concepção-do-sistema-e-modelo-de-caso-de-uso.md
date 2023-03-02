@@ -11,11 +11,11 @@ TG1 - Cenário de negócio, concepção do sistema e modelo de caso de uso
 Funcionários: Informar andamento das Tarefas
 Gestor: Criar Projeto, Adicionar Funcionário ao Projeto, Gerenciar Projeto e Finalizar Projeto.
 *  Descrever os casos de uso de forma resumida:
-1. Informar o andamento das tarefas:
-2. Criar Projeto:
-3. Adicionar Funcionário ao Projeto: 
-4. Gerenciar Projeto:
-5. Finalizar Projeto:
+1. Informar o andamento das tarefas: O sistema vai pedir algumas informações sobre as tarefas do funcionário dentro do projeto. O funcionário deverá colocar as informações(Tempo de trabalho, status da atividade) necessárias e alguns feedbacks.
+2. Criar Projeto: O Sistema vai pedir todas as informações para a criação do projeto(prazo, atividades, etapas). O gestor vai interagir com o sistema adicionando todas as informações necessárias para a criação do projeto.
+3. Adicionar Funcionário ao Projeto: O gestor vai adicionar os funcionários ao sistema para que eles possam informar o andamento de suas atividades e verificar todos os detalhes da nova demanda
+4. Gerenciar Projeto: O Gestor poderá editar todas as informações sobre o projeto, adicionando novas etapas/tarefas, removendo funcionários, mudando prazo e dando feedback aos funcionários
+5. Finalizar Projeto: Com todas as tarefas de finalizadas dentro dos seus prazos, o gestor receberá do sistema todas as informações sobre o desenvolvimento do projeto(feedback de produtividade dos funcionários, cumprimento das tarefas e toda a documentação do projeto). Assim, o gestor poderá finalizar o projeto.
 *  Descrever 1 caso de uso crítico/mais importante do sistema de forma completa: 
 ![WhatsApp Image 2023-02-28 at 14 33 36](https://user-images.githubusercontent.com/100793341/222000045-50dba9b4-50e4-4a54-951b-294d9efa55ba.jpeg)
 ![WhatsApp Image 2023-02-28 at 14 33 37](https://user-images.githubusercontent.com/100793341/222000051-694e1728-d8ad-497a-90bf-6032dcc99a40.jpeg)

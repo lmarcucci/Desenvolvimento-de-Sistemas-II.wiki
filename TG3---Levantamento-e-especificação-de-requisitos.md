@@ -1,5 +1,7 @@
 TG3 - Levantamento e especificação de requisitos
-Requisitos Funcionais:
+
+* Requisitos Funcionais:
+
 O software deve permitir a criação de listas de tarefas e atribuição de tarefas aos membros da equipe.
 
 Deve haver a possibilidade de definir prazos e prioridades para as tarefas.
@@ -12,7 +14,7 @@ O software deve permitir o monitoramento de tempo gasto em cada tarefa e compara
 
 Deve haver a possibilidade de criação de relatórios de progresso do projeto.
 
-Requisitos Não Funcionais:
+* Requisitos Não Funcionais:
 
 O software deve ser fácil de usar e intuitivo, com uma interface amigável e simples.
 

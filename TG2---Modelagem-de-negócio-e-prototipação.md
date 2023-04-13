@@ -4,4 +4,4 @@ TG2 - Modelagem de negócio e prototipação
 
 https://www.figma.com/community/file/1217142995580235354 
 
-![dominio-ds2](https://user-images.githubusercontent.com/100793341/225413324-27c4a1ac-ebfb-40c4-8515-f7291e571639.jpeg)
+![WhatsApp Image 2023-04-13 at 08 00 52](https://user-images.githubusercontent.com/100793341/231875224-b6e7af40-50e7-4863-a293-2d89c2f507f5.jpeg)

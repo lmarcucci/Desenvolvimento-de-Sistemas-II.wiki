@@ -1,0 +1,1 @@
+TG6 – Descrição da arquitetura do sistema
